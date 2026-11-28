@@ -1,0 +1,30 @@
+{
+  "id": "ocean",
+  "name": "Ocean",
+  "description": "Nordic blues sinking into deep sea water.",
+  "author": "StefanoDiPatti",
+  "version": "1.0.0",
+  "tags": [
+    "dark",
+    "gradient",
+    "calm"
+  ],
+  "style": "classic",
+  "palette": {
+    "bg": "#2e3440",
+    "surface": "#3b4252",
+    "raised": "#434c5e",
+    "line": "#4c566a",
+    "text": "#eceff4",
+    "muted": "#a3acbb",
+    "accent": "#88c0d0",
+    "ok": "#a3be8c",
+    "warn": "#ebcb8b",
+    "err": "#bf616a"
+  },
+  "gradient": {
+    "to": "#0f3b57",
+    "angle": "down",
+    "amount": 100
+  }
+}

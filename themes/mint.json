@@ -1,0 +1,28 @@
+{
+  "id": "mint",
+  "name": "Mint",
+  "description": "Fresh light green with a thin font.",
+  "author": "StefanoDiPatti",
+  "version": "1.0.0",
+  "tags": [
+    "light",
+    "font",
+    "nature"
+  ],
+  "style": "classic",
+  "palette": {
+    "bg": "#eef8f2",
+    "surface": "#ffffff",
+    "raised": "#dff0e6",
+    "line": "#bcdcc9",
+    "text": "#10281c",
+    "muted": "#4f7060",
+    "accent": "#19a974",
+    "ok": "#1f8a4d",
+    "warn": "#9a6700",
+    "err": "#c0392b"
+  },
+  "font": {
+    "id": "light"
+  }
+}

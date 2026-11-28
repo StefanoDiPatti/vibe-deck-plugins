@@ -1,0 +1,24 @@
+{
+  "id": "nordic-day",
+  "name": "Nordic day",
+  "description": "The Nordic palette in its light version: soft greys and a calm blue.",
+  "author": "StefanoDiPatti",
+  "version": "1.0.0",
+  "tags": [
+    "light",
+    "calm"
+  ],
+  "style": "classic",
+  "palette": {
+    "bg": "#e5e9f0",
+    "surface": "#eceff4",
+    "raised": "#d8dee9",
+    "line": "#c2cad6",
+    "text": "#2e3440",
+    "muted": "#4c566a",
+    "accent": "#5e81ac",
+    "ok": "#5f8a43",
+    "warn": "#a87b1c",
+    "err": "#bf616a"
+  }
+}
