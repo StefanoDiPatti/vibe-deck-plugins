@@ -1,0 +1,29 @@
+{
+  "id": "cherry",
+  "name": "Cherry",
+  "description": "Deep wine with a bright pink accent and rounded Material shapes.",
+  "author": "StefanoDiPatti",
+  "version": "1.0.0",
+  "tags": [
+    "dark",
+    "colorful"
+  ],
+  "style": "material",
+  "palette": {
+    "bg": "#1d0f16",
+    "surface": "#2a1520",
+    "raised": "#361b29",
+    "line": "#4a2538",
+    "text": "#fbeaf0",
+    "muted": "#c795a8",
+    "accent": "#ff6b9a",
+    "ok": "#6fdc9a",
+    "warn": "#ffc46b",
+    "err": "#ff5d6c"
+  },
+  "gradient": {
+    "to": "#3a1226",
+    "angle": "down",
+    "amount": 100
+  }
+}

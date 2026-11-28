@@ -1,0 +1,29 @@
+{
+  "id": "ice",
+  "name": "Ice",
+  "description": "Light blues fading to white, crisp and cool.",
+  "author": "StefanoDiPatti",
+  "version": "1.0.0",
+  "tags": [
+    "light",
+    "clean"
+  ],
+  "style": "material",
+  "palette": {
+    "bg": "#eaf3fb",
+    "surface": "#ffffff",
+    "raised": "#dbe9f6",
+    "line": "#b9d0e6",
+    "text": "#10243a",
+    "muted": "#506b86",
+    "accent": "#1f7ae0",
+    "ok": "#1f9d55",
+    "warn": "#a86a00",
+    "err": "#cf2a3d"
+  },
+  "gradient": {
+    "to": "#cfe5fa",
+    "angle": "down",
+    "amount": 100
+  }
+}

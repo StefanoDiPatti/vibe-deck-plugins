@@ -23,14 +23,41 @@ stay plugins with code, installed by hand.
 
 Every proposal is checked (same validator as the deck) and approved by hand before it goes in.
 
+## Themes
+
+The market also has **themes** for the tablet: colors, a system font, a gradient and (small) background pictures. Browse them on the
+site (**market.html#themes**); **Install** opens the control panel of your deck to confirm, and then you show the theme on the tablet
+from the list of themes. Make your own in the **[theme editor](https://stefanodipatti.github.io/vibe-deck/themes.html)** and
+press **Propose to the market**: the **Propose a theme** form opens and you paste the JSON the editor copied for you.
+
+A theme is one file, `themes/<id>.json`:
+
+```json
+{
+  "id": "ocean", "name": "Ocean", "description": "Nordic blues sinking into deep sea water.",
+  "author": "StefanoDiPatti", "version": "1.0.0", "tags": ["dark", "gradient"],
+  "style": "classic",
+  "palette": { "bg": "#2e3440", "surface": "#3b4252", "raised": "#434c5e", "line": "#4c566a", "text": "#eceff4", "muted": "#a3acbb", "accent": "#88c0d0", "ok": "#a3be8c", "warn": "#ebcb8b", "err": "#bf616a" },
+  "font": { "id": "light" },
+  "gradient": { "to": "#0f3b57", "angle": "down", "amount": 100 }
+}
+```
+
+Only these fields exist, so there is nothing to execute: `style` is one of the deck styles, `palette` has the 10 colors, `font` is one of
+the system families (a font file you import stays on your own deck, not in the market), `gradient` fades the background, and
+`background` (`{ "data": "data:image/jpeg;base64,…", "opacity": 0-100 }`, at most 400 KB, checked by its first bytes) is optional.
+The build refuses a theme whose text is hard to read (contrast under 4.5 on the background or on the tiles).
+
 ## Layout
 
 ```
 plugins/<id>/plugin.json          id, name, version, author, description, engine, permissions
 plugins/<id>/widgets/*.json       JSON widgets (see "JSON widgets" in the Vibe Deck README)
 plugins/<id>/lang/en.json         English texts and "$rules"
+themes/<id>.json                  a theme: { id, name, description, author, version, tags, style, palette, font, gradient, background }
 packs/<id>.json                   a pack: { id, name, description, author, icon, tags, includes: [plugin ids] }
 packages/<id>-<version>.vdp.json  generated: the package the deck downloads
+packages/<id>-<version>.vdt.json  generated: the theme the deck downloads
 index.json                        generated: the list the deck and the site read
 ```
 

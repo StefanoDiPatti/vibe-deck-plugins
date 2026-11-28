@@ -1,0 +1,24 @@
+{
+  "id": "paper",
+  "name": "Paper",
+  "description": "Clean light greys and a strong blue, for bright rooms.",
+  "author": "StefanoDiPatti",
+  "version": "1.0.0",
+  "tags": [
+    "light",
+    "clean"
+  ],
+  "style": "classic",
+  "palette": {
+    "bg": "#e9ebef",
+    "surface": "#ffffff",
+    "raised": "#f1f3f6",
+    "line": "#cfd5dd",
+    "text": "#1d2430",
+    "muted": "#5f6b7a",
+    "accent": "#2563eb",
+    "ok": "#1f9d55",
+    "warn": "#b7791f",
+    "err": "#d64545"
+  }
+}

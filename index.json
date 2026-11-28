@@ -586,5 +586,420 @@
         "hacker-news"
       ]
     }
+  ],
+  "themes": [
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "description": "Neon keys on black fading into deep purple, with a condensed font.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "colorful"
+      ],
+      "style": "neon",
+      "sw": [
+        "#050505",
+        "#0f0f0f",
+        "#41d1ff"
+      ],
+      "font": "condensed",
+      "gradient": true,
+      "background": false,
+      "url": "packages/aurora-1.0.0.vdt.json",
+      "sha256": "876309ebdb23398f44c0ad2371a25f131a14e83aeb907a87d80224efc8d518f1",
+      "size": 492
+    },
+    {
+      "id": "book",
+      "name": "Book",
+      "description": "Paper colors with a serif font, like a printed page.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "light"
+      ],
+      "style": "classic",
+      "sw": [
+        "#e9ebef",
+        "#ffffff",
+        "#2563eb"
+      ],
+      "font": "serif",
+      "gradient": false,
+      "background": false,
+      "url": "packages/book-1.0.0.vdt.json",
+      "sha256": "767de7f522a78e1243abe0e2e163d0ba7220a4f4545aa52c9b5036b6a3d9459a",
+      "size": 403
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "description": "Deep wine with a bright pink accent and rounded Material shapes.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "colorful"
+      ],
+      "style": "material",
+      "sw": [
+        "#1d0f16",
+        "#2a1520",
+        "#ff6b9a"
+      ],
+      "font": null,
+      "gradient": true,
+      "background": false,
+      "url": "packages/cherry-1.0.0.vdt.json",
+      "sha256": "c36a3a27a26e4902328f4033b00eaffe0ffd838573ee55b3966314d71153a04e",
+      "size": 464
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "description": "Dark purple with neon pink and green, the famous editor palette.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "colorful"
+      ],
+      "style": "classic",
+      "sw": [
+        "#21222c",
+        "#282a36",
+        "#bd93f9"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/dracula-1.0.0.vdt.json",
+      "sha256": "f0e1f9b13fcb30d5c979954d31b767b015e7e233bbb003a6027b98fbdca2d459",
+      "size": 409
+    },
+    {
+      "id": "forest-night",
+      "name": "Forest at night",
+      "description": "Forest greens fading into a darker green, with a thin font.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "nature"
+      ],
+      "style": "classic",
+      "sw": [
+        "#0f1712",
+        "#17231b",
+        "#4cc38a"
+      ],
+      "font": "light",
+      "gradient": true,
+      "background": false,
+      "url": "packages/forest-night-1.0.0.vdt.json",
+      "sha256": "c9a84f304aef5d0db9e9671f7e1ba3a1aa40b8a6719689adc6a6153c605c75c3",
+      "size": 497
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "description": "Deep greens with a fresh mint accent.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "nature"
+      ],
+      "style": "classic",
+      "sw": [
+        "#0f1712",
+        "#17231b",
+        "#4cc38a"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/forest-1.0.0.vdt.json",
+      "sha256": "162cc6c7febe8d17f7f5ff0c9e79e9ccfd09946f5d239d3eb91b205edeef4d46",
+      "size": 378
+    },
+    {
+      "id": "ice",
+      "name": "Ice",
+      "description": "Light blues fading to white, crisp and cool.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "light",
+        "clean"
+      ],
+      "style": "material",
+      "sw": [
+        "#eaf3fb",
+        "#ffffff",
+        "#1f7ae0"
+      ],
+      "font": null,
+      "gradient": true,
+      "background": false,
+      "url": "packages/ice-1.0.0.vdt.json",
+      "sha256": "fadcbc159f86082158254fe50f5c8dff2719e7e28faf6fe218fa49a1a02e1aca",
+      "size": 436
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "description": "Fresh light green with a thin font.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "light",
+        "nature"
+      ],
+      "style": "classic",
+      "sw": [
+        "#eef8f2",
+        "#ffffff",
+        "#19a974"
+      ],
+      "font": "light",
+      "gradient": false,
+      "background": false,
+      "url": "packages/mint-1.0.0.vdt.json",
+      "sha256": "4a1a6007f31730bd161c9045b048c2431174cb34b35496096a548465eaefb5b6",
+      "size": 395
+    },
+    {
+      "id": "nordic-day",
+      "name": "Nordic day",
+      "description": "The Nordic palette in its light version: soft greys and a calm blue.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "light",
+        "calm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#e5e9f0",
+        "#eceff4",
+        "#5e81ac"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/nordic-day-1.0.0.vdt.json",
+      "sha256": "d99f66aa79b20c1ae9361648eaf4e1ad81460c0988e9f0370c881742b2b43b63",
+      "size": 416
+    },
+    {
+      "id": "nordic",
+      "name": "Nordic",
+      "description": "Cool blue-grey with a frosty accent, easy on the eyes at night.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#2e3440",
+        "#3b4252",
+        "#88c0d0"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/nordic-1.0.0.vdt.json",
+      "sha256": "08380e94c434870189acbf7adebc48ac62cbe2c45da108a648b0941bd9f023d8",
+      "size": 402
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "description": "Nordic blues sinking into deep sea water.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#2e3440",
+        "#3b4252",
+        "#88c0d0"
+      ],
+      "font": null,
+      "gradient": true,
+      "background": false,
+      "url": "packages/ocean-1.0.0.vdt.json",
+      "sha256": "49162046166966df3ecc444afa31cc0d22e07efe0485849246a1676764cbd64c",
+      "size": 434
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "description": "Clean light greys and a strong blue, for bright rooms.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "light",
+        "clean"
+      ],
+      "style": "classic",
+      "sw": [
+        "#e9ebef",
+        "#ffffff",
+        "#2563eb"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/paper-1.0.0.vdt.json",
+      "sha256": "d5434cd683f67a889d04a0d6c3f5df464fdc4d4c06aa903614bb7bc86452b56b",
+      "size": 393
+    },
+    {
+      "id": "solarized-light",
+      "name": "Solarized light",
+      "description": "The classic cream and teal palette, light version.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "light",
+        "calm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#eee8d5",
+        "#fdf6e3",
+        "#268bd2"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/solarized-light-1.0.0.vdt.json",
+      "sha256": "453522f5726a367153f5d7ad17510506fff5ca4bea680c8c7d45ca64aa30065d",
+      "size": 408
+    },
+    {
+      "id": "solarized",
+      "name": "Solarized",
+      "description": "The classic low-contrast teal palette, dark version.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#002b36",
+        "#073642",
+        "#268bd2"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/solarized-1.0.0.vdt.json",
+      "sha256": "780dbb2b0b05da38afa62ff48a78c6264527ab65ad225d740bdd0728d5fc6d88",
+      "size": 397
+    },
+    {
+      "id": "sunset-fade",
+      "name": "Sunset fade",
+      "description": "Sunset colors with a soft gradient from purple to wine.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "warm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#17111c",
+        "#221a29",
+        "#ff7a59"
+      ],
+      "font": null,
+      "gradient": true,
+      "background": false,
+      "url": "packages/sunset-fade-1.0.0.vdt.json",
+      "sha256": "2a4d824b9de0144383033bf692df0b6de0f3b258518135cec036900441191462",
+      "size": 460
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "description": "Warm purple and coral, like the sky after the sun goes down.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "warm"
+      ],
+      "style": "classic",
+      "sw": [
+        "#17111c",
+        "#221a29",
+        "#ff7a59"
+      ],
+      "font": null,
+      "gradient": false,
+      "background": false,
+      "url": "packages/sunset-1.0.0.vdt.json",
+      "sha256": "83c4fe32fbd23fc15f4cde2bc7cf1fa1ede3899e8859724997237942907ae80e",
+      "size": 399
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "description": "Green on black with a typewriter font, like an old console.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "retro"
+      ],
+      "style": "classic",
+      "sw": [
+        "#000000",
+        "#07120a",
+        "#22c55e"
+      ],
+      "font": "mono",
+      "gradient": false,
+      "background": false,
+      "url": "packages/terminal-1.0.0.vdt.json",
+      "sha256": "f57122872ad98ebb8aee5255d4f1cb37de9b11d784693c234adcf727186421b3",
+      "size": 424
+    },
+    {
+      "id": "volcano",
+      "name": "Volcano",
+      "description": "Near-black with glowing orange and a red haze at the bottom corner.",
+      "author": "StefanoDiPatti",
+      "version": "1.0.0",
+      "tags": [
+        "dark",
+        "warm"
+      ],
+      "style": "neon",
+      "sw": [
+        "#140b0b",
+        "#211212",
+        "#ff5a36"
+      ],
+      "font": null,
+      "gradient": true,
+      "background": false,
+      "url": "packages/volcano-1.0.0.vdt.json",
+      "sha256": "5ca22257e2cd87708aa7d1fb3e15ebfc3fc592b4bb3e363dde8d3476dfff48e8",
+      "size": 465
+    }
   ]
 }
