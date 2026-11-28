@@ -596,8 +596,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "gradient",
-        "font",
         "colorful"
       ],
       "style": "neon",
@@ -610,8 +608,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/aurora-1.0.0.vdt.json",
-      "sha256": "9f49d9a2869b10ec7824cd098cde8847e830acba42939c04ec3e54549cacfda1",
-      "size": 510
+      "sha256": "876309ebdb23398f44c0ad2371a25f131a14e83aeb907a87d80224efc8d518f1",
+      "size": 492
     },
     {
       "id": "book",
@@ -620,8 +618,7 @@
       "author": "StefanoDiPatti",
       "version": "1.0.0",
       "tags": [
-        "light",
-        "font"
+        "light"
       ],
       "style": "classic",
       "sw": [
@@ -633,8 +630,8 @@
       "gradient": false,
       "background": false,
       "url": "packages/book-1.0.0.vdt.json",
-      "sha256": "853172183490c74da5f68fe120d15d649dd103e9668b1e292e344e34b2fda360",
-      "size": 410
+      "sha256": "767de7f522a78e1243abe0e2e163d0ba7220a4f4545aa52c9b5036b6a3d9459a",
+      "size": 403
     },
     {
       "id": "cherry",
@@ -644,7 +641,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "gradient",
         "colorful"
       ],
       "style": "material",
@@ -657,8 +653,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/cherry-1.0.0.vdt.json",
-      "sha256": "0f207bb55b4df459e52013e0c1cfd98edf073da58c2e246e3d0f34dcdf302b74",
-      "size": 475
+      "sha256": "c36a3a27a26e4902328f4033b00eaffe0ffd838573ee55b3966314d71153a04e",
+      "size": 464
     },
     {
       "id": "dracula",
@@ -691,7 +687,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "gradient",
         "nature"
       ],
       "style": "classic",
@@ -704,8 +699,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/forest-night-1.0.0.vdt.json",
-      "sha256": "d0d4adcccc84264c9d0475733ba77f0b16d90abc0d7343f0d820ef1a627e9221",
-      "size": 508
+      "sha256": "c9a84f304aef5d0db9e9671f7e1ba3a1aa40b8a6719689adc6a6153c605c75c3",
+      "size": 497
     },
     {
       "id": "forest",
@@ -738,7 +733,6 @@
       "version": "1.0.0",
       "tags": [
         "light",
-        "gradient",
         "clean"
       ],
       "style": "material",
@@ -751,8 +745,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/ice-1.0.0.vdt.json",
-      "sha256": "a42cf4675b1bad52b11b1fbbef6b589a0bfd1c535144ed8edd0b7634a2b0574e",
-      "size": 447
+      "sha256": "fadcbc159f86082158254fe50f5c8dff2719e7e28faf6fe218fa49a1a02e1aca",
+      "size": 436
     },
     {
       "id": "mint",
@@ -762,7 +756,6 @@
       "version": "1.0.0",
       "tags": [
         "light",
-        "font",
         "nature"
       ],
       "style": "classic",
@@ -775,8 +768,8 @@
       "gradient": false,
       "background": false,
       "url": "packages/mint-1.0.0.vdt.json",
-      "sha256": "373f197e1f19bde0bd2ae2ce6355cf93386594eccd837b2f389857873ef96a33",
-      "size": 402
+      "sha256": "4a1a6007f31730bd161c9045b048c2431174cb34b35496096a548465eaefb5b6",
+      "size": 395
     },
     {
       "id": "nordic-day",
@@ -832,7 +825,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "gradient",
         "calm"
       ],
       "style": "classic",
@@ -845,8 +837,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/ocean-1.0.0.vdt.json",
-      "sha256": "4605bdee21a217e5d16375fbf4a21cdd918b520f26fdf3c6c7349930d4c1f9fc",
-      "size": 445
+      "sha256": "49162046166966df3ecc444afa31cc0d22e07efe0485849246a1676764cbd64c",
+      "size": 434
     },
     {
       "id": "paper",
@@ -925,7 +917,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "gradient",
         "warm"
       ],
       "style": "classic",
@@ -938,8 +929,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/sunset-fade-1.0.0.vdt.json",
-      "sha256": "a1853a258e26824c7742ec94f74a243e2fff6ef4c17ea7725ccee5ff23d0d921",
-      "size": 471
+      "sha256": "2a4d824b9de0144383033bf692df0b6de0f3b258518135cec036900441191462",
+      "size": 460
     },
     {
       "id": "sunset",
@@ -972,7 +963,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "font",
         "retro"
       ],
       "style": "classic",
@@ -985,8 +975,8 @@
       "gradient": false,
       "background": false,
       "url": "packages/terminal-1.0.0.vdt.json",
-      "sha256": "9ff3643fd3058f7991c2ee94f49e00cb2645d3957bfaaf24fa43befa82f1f9d1",
-      "size": 431
+      "sha256": "f57122872ad98ebb8aee5255d4f1cb37de9b11d784693c234adcf727186421b3",
+      "size": 424
     },
     {
       "id": "volcano",
@@ -996,7 +986,6 @@
       "version": "1.0.0",
       "tags": [
         "dark",
-        "gradient",
         "warm"
       ],
       "style": "neon",
@@ -1009,8 +998,8 @@
       "gradient": true,
       "background": false,
       "url": "packages/volcano-1.0.0.vdt.json",
-      "sha256": "2755e50b18b6e25372df28abd76037dd4620074c36e1a13c28d337d50c0cfbb4",
-      "size": 476
+      "sha256": "5ca22257e2cd87708aa7d1fb3e15ebfc3fc592b4bb3e363dde8d3476dfff48e8",
+      "size": 465
     }
   ]
 }
